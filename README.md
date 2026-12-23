@@ -1,4 +1,7 @@
-<img src="assets/hero-en.svg" width="100%" alt="Vlad Nesterov. Software engineer, founder of Nekuro Core. I build systems that move money and messages: Telegram platforms, blockchain and payments, AI agents. 5 years in engineering and system analysis. I do the full development cycle: from requirements to launch. I work alone or with the team of my studio, Nekuro Core.">
+<picture>
+  <source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/nester512/nester512/main/assets/hero-en-m.svg">
+  <img src="assets/hero-en.svg" width="100%" alt="Vlad Nesterov. Software engineer, founder of Nekuro Core. I build systems that move money and messages: Telegram platforms, blockchain and payments, AI agents. 5 years in engineering and system analysis. I do the full development cycle: from requirements to launch. I work alone or with the team of my studio, Nekuro Core.">
+</picture>
 
 <p align="center">
   <a href="https://t.me/nester512"><img src="assets/btn-telegram.svg" height="44" alt="Telegram"></a>
@@ -13,11 +16,17 @@ My studio: [Nekuro Core](https://nekuro-core.com).
 
 ## What I do
 
-<img src="assets/domains-en.svg" width="100%" alt="Telegram platforms, blockchain and payments, AI automation, services and APIs, system analysis, infrastructure">
+<picture>
+  <source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/nester512/nester512/main/assets/domains-en-m.svg">
+  <img src="assets/domains-en.svg" width="100%" alt="Telegram platforms, blockchain and payments, AI automation, services and APIs, system analysis, infrastructure">
+</picture>
 
 ## What I build with
 
-<img src="assets/stack-en.svg" width="100%" alt="Languages: Python, Go, TypeScript. Data and queues: PostgreSQL, Redis, ClickHouse, Kafka, RabbitMQ. Infrastructure: Docker, Kubernetes, GitLab CI, Grafana. AI models: Claude, OpenAI.">
+<picture>
+  <source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/nester512/nester512/main/assets/stack-en-m.svg">
+  <img src="assets/stack-en.svg" width="100%" alt="Languages: Python, Go, TypeScript. Data and queues: PostgreSQL, Redis, ClickHouse, Kafka, RabbitMQ. Infrastructure: Docker, Kubernetes, GitLab CI, Grafana. AI models: Claude, OpenAI.">
+</picture>
 
 ## Experience
 

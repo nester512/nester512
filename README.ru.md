@@ -1,4 +1,7 @@
-<img src="assets/hero-ru.svg" width="100%" alt="Влад Нестеров. Software engineer, основатель Nekuro Core. Делаю системы, через которые идут деньги и сообщения: Telegram-платформы, блокчейн и платежи, AI-агенты. 5 лет в разработке и системном анализе. Реализую полный цикл разработки: от требований до запуска. Работаю один или с командой своей студии Nekuro Core.">
+<picture>
+  <source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/nester512/nester512/main/assets/hero-ru-m.svg">
+  <img src="assets/hero-ru.svg" width="100%" alt="Влад Нестеров. Software engineer, основатель Nekuro Core. Делаю системы, через которые идут деньги и сообщения: Telegram-платформы, блокчейн и платежи, AI-агенты. 5 лет в разработке и системном анализе. Реализую полный цикл разработки: от требований до запуска. Работаю один или с командой своей студии Nekuro Core.">
+</picture>
 
 <p align="center">
   <a href="https://t.me/nester512"><img src="assets/btn-telegram.svg" height="44" alt="Telegram"></a>
@@ -13,11 +16,17 @@
 
 ## Чем занимаюсь
 
-<img src="assets/domains-ru.svg" width="100%" alt="Telegram-платформы, блокчейн и платежи, AI-автоматизация, сервисы и API, системный анализ, инфраструктура">
+<picture>
+  <source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/nester512/nester512/main/assets/domains-ru-m.svg">
+  <img src="assets/domains-ru.svg" width="100%" alt="Telegram-платформы, блокчейн и платежи, AI-автоматизация, сервисы и API, системный анализ, инфраструктура">
+</picture>
 
 ## На чём строю
 
-<img src="assets/stack-ru.svg" width="100%" alt="Языки: Python, Go, TypeScript. Данные и очереди: PostgreSQL, Redis, ClickHouse, Kafka, RabbitMQ. Инфраструктура: Docker, Kubernetes, GitLab CI, Grafana. AI-модели: Claude, OpenAI.">
+<picture>
+  <source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/nester512/nester512/main/assets/stack-ru-m.svg">
+  <img src="assets/stack-ru.svg" width="100%" alt="Языки: Python, Go, TypeScript. Данные и очереди: PostgreSQL, Redis, ClickHouse, Kafka, RabbitMQ. Инфраструктура: Docker, Kubernetes, GitLab CI, Grafana. AI-модели: Claude, OpenAI.">
+</picture>
 
 ## Опыт
 
